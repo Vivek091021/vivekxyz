@@ -1555,7 +1555,7 @@ button:hover {
 /* ===============================
    MOBILE CENTER ALIGN FIX (FINAL)
    =============================== */
-@media (max-width: 576px) {
+@media (max-width: 320px) {
 
   /* MAIN CONTENT CENTER */
   .main {
