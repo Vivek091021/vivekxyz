@@ -1550,57 +1550,38 @@ button:hover {
   }
 }
 
-
-
-/* ===============================
-   MOBILE CENTER ALIGN FIX (FINAL)
+  /* ===============================
+   STRUCTURE LEVEL MOBILE FIX
    =============================== */
-@media (max-width: 320px) {
+@media (max-width: 576px) {
 
-  /* MAIN CONTENT CENTER */
+  /* layout flex hatao */
+  .layout {
+    display: block !important;
+  }
+
+  /* main full width */
   .main {
-    margin-left: 0 !important;
-    padding-left: 0 !important;
-    padding-right: 0 !important;
-    text-align: center;
+    width: 100% !important;
+    margin: 0 auto !important;
+    padding: 0 !important;
   }
 
-  /* TOPBAR CENTER */
-  .topbar {
-    margin-left: 0 !important;
-    justify-content: center;
-    text-align: center;
+  /* container center */
+  .container {
+    max-width: 100% !important;
+    padding: 0 16px !important;
+    margin: 0 auto !important;
   }
 
-  /* HERO TEXT PERFECT CENTER */
+  /* hero center */
+  .hero {
+    margin: 0 auto !important;
+  }
+
   .hero-text {
-    margin-left: 0 !important;
-    margin-bottom: 0;
-    max-width: 100%;
-    text-align: center;
+    margin: 0 auto !important;
+    text-align: center !important;
   }
 
-  .hero-text p {
-    margin-right: 0 !important;
-  }
-
-  /* HERO IMAGE CENTER */
-  .hero-img {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-  }
-
-  /* BIO SECTION CENTER */
-  .bio-container {
-    align-items: center;
-    text-align: center;
-  }
-
-  /* SERVICES / CARDS CENTER */
-  .service-container,
-  .award-container,
-  .testimonial-container {
-    align-items: center;
-  }
 }
