@@ -1552,3 +1552,55 @@ button:hover {
 
 
 
+/* ===============================
+   MOBILE CENTER ALIGN FIX (FINAL)
+   =============================== */
+@media (max-width: 576px) {
+
+  /* MAIN CONTENT CENTER */
+  .main {
+    margin-left: 0 !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+    text-align: center;
+  }
+
+  /* TOPBAR CENTER */
+  .topbar {
+    margin-left: 0 !important;
+    justify-content: center;
+    text-align: center;
+  }
+
+  /* HERO TEXT PERFECT CENTER */
+  .hero-text {
+    margin-left: 0 !important;
+    margin-bottom: 0;
+    max-width: 100%;
+    text-align: center;
+  }
+
+  .hero-text p {
+    margin-right: 0 !important;
+  }
+
+  /* HERO IMAGE CENTER */
+  .hero-img {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  /* BIO SECTION CENTER */
+  .bio-container {
+    align-items: center;
+    text-align: center;
+  }
+
+  /* SERVICES / CARDS CENTER */
+  .service-container,
+  .award-container,
+  .testimonial-container {
+    align-items: center;
+  }
+}
